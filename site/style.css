@@ -591,3 +591,124 @@ footer strong {
     font-size: 26px;
     font-weight: bold;
 }
+/* PRODUTOS QUE RECOMENDO */
+
+.products-section {
+    margin-top: 30px;
+    padding: 20px 15px;
+    background: rgba(138, 92, 255, 0.06);
+    border: 1px solid rgba(138, 92, 255, 0.25);
+    border-radius: 18px;
+}
+
+.products-desc {
+    color: #bdb5cc;
+    font-size: 13px;
+    text-align: center;
+    margin: 12px 0 20px;
+    line-height: 1.5;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.product-card {
+    background: #21182f;
+    border: 1px solid rgba(138, 92, 255, 0.2);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    border-color: #8a5cff;
+    box-shadow: 0 5px 20px rgba(138, 92, 255, 0.2);
+}
+
+.product-image {
+    position: relative;
+    background: #ffffff;
+}
+
+.product-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    display: block;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.product-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #7542cf;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.product-content {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.product-content h3 {
+    font-size: 14px;
+    color: #ffffff;
+    margin: 0 0 8px;
+}
+
+.product-content p {
+    color: #bdb5cc;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.btn-product {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #8a5cff, #5b3fcf);
+    color: white;
+    padding: 11px 5px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: auto;
+    transition: 0.3s;
+}
+
+.btn-product:hover {
+    background: #956dff;
+}
+
+.products-warning {
+    font-size: 10px;
+    color: #a49bb5;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 15px;
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 340px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+}
